@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+    {{about.title}}
+{% endblock %}
+
+{% block corecss %}
+<link rel="stylesheet"
+      href="{% static 'english_app/about.css' %}">
+
+{% endblock %}
+
+{% block content %}
+
+<div class="about-container">
+
+    <h1>{{ about.title }}</h1>
+
+    <p>{{ about.description }}</p>
+
+    <h2>Our Mission</h2>
+
+    <p>{{ about.mission }}</p>
+
+
+    <h2>Features</h2>
+
+    <div class="features">
+
+        {% for feature in about.features %}
+
+            <div class="feature-card">
+                <h3>{{ feature }}</h3>
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

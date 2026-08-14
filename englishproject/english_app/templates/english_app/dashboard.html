@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block corecss %}
+<link rel="stylesheet" href="{% static 'english_app/style.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="dashboard-page">
+    <div class="tile">
+        <h2>Welcome, {{ data.user.name }}</h2>
+        <p>Level: {{ data.user.level }}</p>
+        <p>Points: {{ data.user.points }}</p>
+    </div>
+
+    <div class="tile">
+        <h2>Your Stats</h2>
+        <p>Courses Completed: {{ data.stats.courses_completed }}</p>
+        <p>Quizzes Taken: {{ data.stats.quizzes_taken }}</p>
+        <p>Accuracy: {{ data.stats.accuracy }}%</p>
+    </div>
+
+    <div class="tile">
+        <h2>Recent Courses</h2>
+
+        {% for course in data.recent_courses %}
+        <p>{{ course.title }}</p>
+        <div class="progress-bar">
+            <div class="progress" data-progress="{{ course.progress }}"></div>
+        </div>
+        <br>
+        {% endfor %}
+    </div>
+</div>
+
+<script>
+    document.querySelectorAll('.progress[data-progress]').forEach(function (progress) {
+        progress.style.width = progress.getAttribute('data-progress') + '%';
+    });
+</script>
+{% endblock %}

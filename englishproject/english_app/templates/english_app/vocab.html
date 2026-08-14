@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+Vocabulary
+{% endblock %}
+
+{% block content %}
+<div class="vocab-page">
+    <h1>Vocabulary Words</h1>
+    <p>Build your word bank with these useful English terms.</p>
+
+    <div class="envelope">
+        {% for item in vocabulary %}
+        <div class="card" style="height: 250px;">
+            <h2>{{ item.word }}</h2>
+            <p><strong>Meaning:</strong> {{ item.meaning }}</p>
+            <p><strong>Sentence:</strong> {{ item.sentence }}</p>
+            <p><strong>Synonym:</strong> {{ item.synonym }}</p>
+            <p><strong>Antonym:</strong> {{ item.antonym }}</p>
+            <p><strong>Pronunciation:</strong> {{ item.pronunciation }}</p>
+        </div>
+        {% empty %}
+        <p>No vocabulary words available yet.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

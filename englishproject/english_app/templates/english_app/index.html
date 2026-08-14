@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home | English Learning Platform
+{% endblock %}
+
+{% block content %}
+<section class="home-hero">
+    <div class="hero-copy">
+        <span class="eyebrow">Learn smarter. Speak confidently.</span>
+        <h1>Build strong English skills for everyday life.</h1>
+        <p>
+            Explore engaging lessons, improve your vocabulary, and practice with clear,
+            real-world examples designed to make learning English enjoyable and effective.
+        </p>
+
+        <div class="hero-actions">
+            <a href="/lessons/" class="primary-btn">Start Learning</a>
+            <a href="/vocab/" class="secondary-btn">Browse Vocabulary</a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>12k+</strong>
+                <span>Students</span>
+            </div>
+            <div>
+                <strong>180+</strong>
+                <span>Lesson Topics</span>
+            </div>
+            <div>
+                <strong>4.9/5</strong>
+                <span>Average Rating</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="floating-badge">Daily Goal: 30 min</div>
+        <div class="learning-card main-card">
+            <div class="card-top">
+                <span class="tag">Vocabulary</span>
+                <span class="score">82%</span>
+            </div>
+            <h3>Conversation Confidence</h3>
+            <ul>
+                <li>✔ Daily phrases</li>
+                <li>✔ Pronunciation tips</li>
+                <li>✔ Real-life examples</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="feature-section">
+    <div class="section-heading">
+        <span>Why choose us</span>
+        <h2>Everything you need to improve faster</h2>
+    </div>
+
+    <div class="feature-grid">
+        <article class="feature-card">
+            <div class="icon">🎯</div>
+            <h3>Goal-based learning</h3>
+            <p>Follow guided paths that help you move from beginner to confident speaker step by step.</p>
+        </article>
+        <article class="feature-card">
+            <div class="icon">🗣️</div>
+            <h3>Speak naturally</h3>
+            <p>Practice practical phrases and conversation patterns used in real everyday situations.</p>
+        </article>
+        <article class="feature-card">
+            <div class="icon">📘</div>
+            <h3>Vocabulary builder</h3>
+            <p>Grow your word bank through short, memorable lessons and repeated review activities.</p>
+        </article>
+    </div>
+</section>
+
+<section class="lesson-preview">
+    <div class="section-heading left">
+        <span>Popular tracks</span>
+        <h2>Start with the lessons that matter most</h2>
+    </div>
+
+    <div class="lesson-grid">
+        <div class="lesson-item">
+            <span class="lesson-tag">Beginner</span>
+            <h3>Alphabets & Sounds</h3>
+            <p>Learn letters, pronunciation, and common sound patterns.</p>
+        </div>
+        <div class="lesson-item">
+            <span class="lesson-tag">Core Skills</span>
+            <h3>Basic Vocabulary</h3>
+            <p>Master useful everyday words for daily conversation and writing.</p>
+        </div>
+        <div class="lesson-item">
+            <span class="lesson-tag">Everyday</span>
+            <h3>Foods & Drinks</h3>
+            <p>Build confidence talking about meals, shopping, and dining out.</p>
+        </div>
+        <div class="lesson-item">
+            <span class="lesson-tag">Grammar</span>
+            <h3>Parts of Speech</h3>
+            <p>Understand the building blocks of English grammar and structure.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

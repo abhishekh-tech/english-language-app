@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block title %}
+Lessons
+{% endblock %}
+
+
+{% block corecss %}
+    <link rel="stylesheet" href="{% static 'english_app/style.css' %}?v=2">
+    <link rel="stylesheet" href="{% static 'english_app/lesson.css' %}">
+{% endblock %}
+
+
+{% block content %}
+    <div class="envelope">
+        {% for item in lessons %}
+            <a href="#" class="card">
+                <h2>{{item.title}}</h2>
+                <h3>{{item.desc}}</h3>
+            </a>
+        {% endfor %}
+    </div>
+{% endblock %}
+

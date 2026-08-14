@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}My App{% endblock %}</title>
+
+    <!-- Core CSS Block -->
+    {% block corecss %}
+    <link rel="stylesheet" href="{% static 'english_app/style.css' %}?v=2">
+    {% endblock %}
+</head>
+
+<body>
+    <div class="header">
+        English Learning Platform
+    </div>
+    <nav>
+        <ul class="navbar">
+            {% for item in navbar %}
+                <li><a href="{{ item.url }}">{{ item.name }}</a></li>
+            {% endfor %}
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <ul>
+                {% for item in sidebar %}
+                    <li><a href="{{ item.url }}">{{ item.name }}</a></li>
+                {% endfor %}
+            </ul>
+        </aside>
+
+        <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+    </div>
+</body>
+</html>
